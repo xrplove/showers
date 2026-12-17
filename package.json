@@ -11,7 +11,7 @@
     "miniflare": "5.20261104.0-beta",
     "nunjucks": "3.2.4",
     "uglify-js": "3.19.3",
-    "vite": "8.3.6"
+    "vite": "8.4.4"
   },
   "type": "module",
   "engines": {
